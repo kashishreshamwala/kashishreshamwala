@@ -1,6 +1,6 @@
 # Hi there 👋, I'm **Kashish Reshamwala**  
 
-### 🐍 **Python Developer | Django & Backend Specialist | Data Scientist in Progress**  
+### **Python Developer | Django & Backend Specialist | Data Scientist in Progress**  
 🎓 *MSc AI & Machine Learning Student* | 📊 *Transforming Data & Code into Scalable Solutions*
 
 Email Me 👉 ✉️ [kash7405@gmail.com](mailto:kash7405@gmail.com) for Collaboration / Projects / Opportunities. 😊
